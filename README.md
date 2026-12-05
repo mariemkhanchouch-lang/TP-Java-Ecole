@@ -26,7 +26,7 @@ Etudiant : représente un étudiant et permet de calculer sa moyenne.
 
 Enseignant : représente un enseignant.
 
-Main : permet de tester le programme.
+main : permet de tester le programme.
 
 Cours : classe bonus.
 
